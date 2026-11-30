@@ -1,0 +1,19 @@
+{
+ "backbone": "Qwen/Qwen2.5-7B",
+ "backbone_revision": "d149729398750b98c0af14eb82c78cfe92750796",
+ "lora": {
+  "alpha": 32,
+  "dropout": 0.05,
+  "r": 16
+ },
+ "lora_target_modules": [
+  "q_proj",
+  "k_proj",
+  "v_proj",
+  "o_proj"
+ ],
+ "K": 16,
+ "history": 16,
+ "max_zones": 5,
+ "dtype": "bfloat16"
+}

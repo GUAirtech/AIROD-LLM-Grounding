@@ -1,0 +1,16 @@
+AIROD-LLM-Grounding
+Copyright (c) 2026 GU Airtech Inc. (주식회사 지유에어테크)
+
+This project uses the Qwen2.5-7B base model (https://huggingface.co/Qwen/Qwen2.5-7B),
+Copyright (c) Alibaba Cloud, licensed under the Apache License, Version 2.0
+(https://www.apache.org/licenses/LICENSE-2.0).
+
+The base model weights are not included in this repository; they are downloaded from the
+Hugging Face Hub at run time. The LoRA adapter, numeric input/output layers, normalization
+statistics, building descriptions, example data and code in this repository are original work
+of GU Airtech Inc. (주식회사 지유에어테크) and are licensed under CC BY-NC 4.0 (see LICENSE).
+
+The Korean building descriptions were generated with Qwen2.5-14B-Instruct
+(https://huggingface.co/Qwen/Qwen2.5-14B-Instruct).
+The example inputs were produced with EnergyPlus (https://energyplus.net) through Sinergym
+(https://github.com/ugr-sail/sinergym).
